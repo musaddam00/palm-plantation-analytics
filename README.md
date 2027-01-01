@@ -1,4 +1,7 @@
 # 🌴 Palm Plantation Analytics
+<img width="1382" height="793" alt="Screenshot_3199" src="https://github.com/user-attachments/assets/b4c51052-2b00-418e-af2e-30fe0b46c58b" />
+
+
 
 **Analisis Data Produksi dan Biaya Operasional Perkebunan Kelapa Sawit Menggunakan PostgreSQL dan Power BI**
 
